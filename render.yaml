@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: food-business-website
+    runtime: python
+    buildCommand: ""
+    startCommand: python food_website.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_PIN
+        value: "1234"
